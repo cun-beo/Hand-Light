@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+/* ẨN CAMERA */
+video {
+  display: none;
+  transform: scaleX(-1);
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  transform: scaleX(-1);
+}
